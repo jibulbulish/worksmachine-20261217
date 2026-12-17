@@ -1,5 +1,7 @@
 # SPDX-License-Identifier: MIT
 """Works on My Machine: one excuse, the machine as bribed witness."""
+# The joke: setup is a README, a dependency list, and forgiveness.
+# The twist: the other machine has only finished stage one.
 import os
 from pathlib import Path
 TEXT = (
